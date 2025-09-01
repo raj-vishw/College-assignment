@@ -1,0 +1,23 @@
+body{
+    text-align: left;
+    background-color: aliceblue;
+}
+
+table{
+    border-collapse: collapse;
+    border-spacing: 12px;
+}
+
+
+th,td{
+    padding: 5px;
+}
+
+tr{
+    border-bottom: 1px solid #ddd;
+}
+
+
+tr:nth-child(even){
+    background-color: #d6eeee;
+}

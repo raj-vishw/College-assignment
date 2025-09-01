@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My invoice </title>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+<body style="text-align: left;" >
+    <h3>A complex Table</h3>
+    <table border="2px" style="border-collapse: collapse;border-style:ridge;">
+        <thead style="font-style: italic;">
+            <tr> <td colspan="4"> <b>Invoice #1234567890</b></td> <td > <b>29 Feburary 2025 </b></td></tr>
+            <tr> <td colspan="3"> Pay to : <br>BMW Dealerhsip <br>Royal street <br>DUbai</td> <td colspan="2"> Customer: <br>Nishnat Pattnaik <br>Nali road <br>Cuttack</td></tr>
+        </thead>
+        <tbody>
+            <tr> <th colspan="2"> Name/Description </th> <th colspan="1">Qty.</th> <td>@</td> <td colspan="2">Cost</td></tr>
+
+            <tr> <td rowspan="2">Office <br>Stationary</td> <td> Paperclips</td> <td>1</td> <td>$10000</td> <td>$11000</td></tr>
+            <tr> <td>Staples(Box) </td> <td>1</td> <td>$9880</td> <td>$2000</td></tr>
+        </tbody>
+        <tfoot>
+            <tr> <td colspan="4"><b>Subtotal</b> </td> <td> 2</td></tr>
+            <tr> <td colspan="3"> Tax</td> <td colspan="1">0%</td>  <td colspan="2">0</td></tr>
+            <tr> <td colspan="4"> <b>Grand total </b></td> <td>$13000</td> </tr>
+        </tfoot>
+
+        </table>
+</body>
+</html>
